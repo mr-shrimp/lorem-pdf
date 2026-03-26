@@ -1,0 +1,92 @@
+# ----------------------------
+
+# PYTHON
+
+# ----------------------------
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+
+# ----------------------------
+
+# BUILD / DIST (PyInstaller)
+
+# ----------------------------
+
+build/
+dist/
+*.spec
+
+# ----------------------------
+
+# INSTALLER OUTPUT
+
+# ----------------------------
+
+dist_installer/
+*.exe
+
+# ----------------------------
+
+# LOGS / TEMP FILES
+
+# ----------------------------
+
+*.log
+*.tmp
+*.bak
+
+# ----------------------------
+
+# IDE / EDITOR
+
+# ----------------------------
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------------
+
+# OS FILES
+
+# ----------------------------
+
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+
+# OPTIONAL (UNCOMMENT IF NEEDED)
+
+# ----------------------------
+
+# If you ever generate PDFs locally
+
+# output/
+
+# *.pdf
+
+# If you add environment variables
+
+# .env
+
+# ----------------------------
+
+# KEEP IMPORTANT FILES
+
+# ----------------------------
+
+!README.md
+!requirements.txt
+!installer.iss
+!logo.ico
+!logo.png
